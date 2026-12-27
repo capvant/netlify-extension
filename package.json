@@ -1,0 +1,23 @@
+{
+  "name": "capvant",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "engines": { "node": ">=20.12.2" },
+  "scripts": {
+    "build": "netlify-extension build",
+    "check": "tsc --noEmit",
+    "dev": "netlify-extension dev"
+  },
+  "dependencies": {
+    "@netlify/functions": "^5.2.0",
+    "@netlify/sdk": "^5.0.6"
+  },
+  "devDependencies": {
+    "@netlify/netlify-plugin-netlify-extension": "^1.2.4",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
