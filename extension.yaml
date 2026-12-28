@@ -2,3 +2,8 @@ config:
   slug: 2ycbna0z-capvant
   name: Capvant
   description: Add a business funding page to your website. Your customers compare funding options on Capvant.
+  # Netlify only publishes details.md when a ui section is present.
+  ui:
+    build:
+      command: "true"
+    surfaces: []
