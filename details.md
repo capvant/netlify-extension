@@ -15,7 +15,7 @@ Your funding page is now at `/capvant/fund`. Put a link to it wherever it helps.
 <a href="/capvant/fund">See funding options</a>
 ```
 
-![The funding page](assets/fund-page.png)
+![The funding page](/assets/fund-page.png)
 
 ## Good to know
 

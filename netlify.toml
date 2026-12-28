@@ -1,5 +1,5 @@
 [build]
-command = "netlify-extension build"
+command = "netlify-extension build && cp details.md .ntli/site/static/ && mkdir -p .ntli/site/static/ui && cp -R assets .ntli/site/static/ui/"
 publish = ".ntli/site/static"
 
 [dev]
